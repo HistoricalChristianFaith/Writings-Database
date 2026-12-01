@@ -84,3 +84,15 @@ No extra OCRs (the other archive.org copies 403/401). Orations 4 and 5 and the I
   `"why": "print typo …"` in each merged.json). Many are wrong verse numbers in notes that were verified from the
   body text (Cant. "xi." → ii. 15, "Cor. xvii. 7" → 2 Cor. xii. 7). New Advent modernizes spelling ("today",
   "yourself"), so it is useless for hyphenation questions; CCEL is the better comparison.
+
+npnf103 (Augustine, On the Trinity) — scan `bwb_W9-DJJ-988_3` (prep's pick, 12/12), extra OCR
+`aselectlibraryof03unknuoft` (the 1886 printing); leaf = printed page + 9 (prep's page_numbers map and `leaf.py
+--find` labels are one too low). The 15 Book files collated 2026-12-01 by per-Book lead agents (brief:
+standardization/collate/TRINITY_LEAD_BRIEF.md); prep's leaf ranges were blown wide by stray hits, set by hand.
+- ThML's range overlaps at Book edges: a Book's "missing marker" for the first ThML note in range is usually the
+  previous Book's last note (Books 7, 8, 12). Several identical notes ("Unum/Unus", Book 4) and repeated contexts
+  (Book 1, "whom the world cannot receive") fool analyze's matcher: fix the mapping in analysis.json by hand.
+- Beta-code and transliterated Greek in Shedd's "—W. G. T. S." notes and the body (ousia, eusebeia, teletai).
+- Print quirks kept: Books 2 and 8 print no "1." on the Preface; Book 4 prints "22.—although" (a section starting
+  mid-sentence after a heading); Book 2 printed two "26." (the second corrected to 27).
+- Latin words italicized in the print's body were left plain (the files never italicized them).
