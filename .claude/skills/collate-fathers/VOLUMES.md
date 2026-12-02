@@ -18,6 +18,14 @@ this in other NPNF1 volumes.
 
 npnf106 (Augustine, Harmony etc.) — scan `aselectlibrary06unknuoft`, leaf = printed page + 17. Footnote-def drift
 happened where the print sets one note number at several marks.
+- Sermons on Selected Lessons of the NT (97 files, collated 2026-12-02 by 8 leads, brief
+  standardization/collate/SERMONS_NT_LEAD_BRIEF.md): leaf = printed page + 17 (the OCR's own page labels from
+  `leaf.py --find` read one lower). prep's leaf ranges are useless for one-sermon files (the volume's contents
+  pages hit every title): set them from where each sermon's first and last words fall. Consecutive sermons share a
+  leaf, so analyze reports the previous sermon's last ThML note as "no marker" in many files: move `th_lo` past it.
+  Errors shared by ours and CCEL are frequent: "thou shall/will" for the print's "shalt/wilt", "thee" for "time",
+  dropped doubled words ("that that", "had had"), lost clauses (Sermons 77 §9, 84) and commas. A note mark can sit
+  on a section number ("27.<sup>…" in Sermon 21, which analyze then misses as a section start).
 
 npnf208 (Basil) — scan `niceneandpostnic08unknuoft` (1895), leaf = printed page + 86; extra OCRs
 `selectlibraryofn08scha`, `selectlibraryofn0008phil_q3e0`. ThML notes have many broken Greek entities/typos, so
