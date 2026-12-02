@@ -96,3 +96,15 @@ standardization/collate/TRINITY_LEAD_BRIEF.md); prep's leaf ranges were blown wi
 - Print quirks kept: Books 2 and 8 print no "1." on the Preface; Book 4 prints "22.—although" (a section starting
   mid-sentence after a heading); Book 2 printed two "26." (the second corrected to 27).
 - Latin words italicized in the print's body were left plain (the files never italicized them).
+
+npnf206 (Jerome, Letters and Select Works; Fremantle 1893) — scan `selectlibraryofn06schauoft`, leaf = printed page
++ 42; extra OCRs `selectlibraryofn06scha`, `selectlibraryof06scha`. Against Jovinianus Books 1-2 collated 2026-12-02
+(brief: standardization/collate/JOVINIAN_LEAD_BRIEF.md); Book 1 starts on n388 (n386-387 end Against Helvidius).
+- The fathers2 text has no em dashes at all: every print dash is a bare hyphen ("him:-\"This", "live,-that").
+- Chapter numbers "N. " open paragraphs; a number glued to a note mark ("11.<sup>…</sup> Hippocrates") hides it from
+  naive "N. " searches — the print has "11. ¹Hippocrates", so write "N. <sup>…</sup>Word".
+- analyze can mis-map two adjacent markers, showing as "drift" plus a "missing" marker when ours are right: check
+  the refmap before moving notes. Auto "split" hunks can take a wrong CCEL reading ("And so on after" = print "And
+  soon after"): review them too.
+- The print sometimes sets one note number on two marks sharing one note; ThML splits it into two notes.
+- "R. V."/"R.V." spacing varies note by note. build.py does not turn "--" into "—" in custom note texts (hand fix).
