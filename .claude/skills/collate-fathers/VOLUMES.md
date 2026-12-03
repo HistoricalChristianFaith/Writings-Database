@@ -176,3 +176,12 @@ Book, each adjudicating its own packet; brief: standardization/collate/AMBROSE_F
   are in every scan.
 - Shared ours/CCEL errors are frequent ("everlasting doom" = doors, "all/an", "be/he", lost "there", "us", "true");
   ThML drops words in notes and writes the Chi-Rho glyph as "Χρ". analyze reads adjacent marks ("²,³") as drift.
+- On the Holy Spirit Books 1-3 collated 2026-12-03 (three leads, brief standardization/collate/AMBROSE_SPIRIT_LEAD_BRIEF.md;
+  leaves n124-n189). Book I has no "Introduction" heading in the print (BOOK I., then the synopsis). The print's own
+  numbering, kept: Book 1 skips 24, 33-39, 135-154 and prints 81, 102, 132, 182 twice; Book 2 skips 121; Book 3 prints
+  14 twice, skips 40, and runs 90, 91, 92, 91, 92, 93. Two identical notes (S. Matt. xii. 32, Book 1 nn. 66-67) and
+  two marks after one phrase (Book 2) make analyze report false drift: fix the refmap in analysis.json.
+- The print sets quoted words italic inside the italic synopses, so ours closes the italics early and loses Latin and
+  Greek italics there; notes "identical to ThML (plain text)" lose italics and dashes (the build restores ThML's).
+  The scan's right edge is cut on n173 and n189 (the extra OCRs have the words). Print note slips: "Cor. v. 21",
+  "[cxxviii.]", "Luke iv. 16", "Isa. xlii. 12 ff." (= xlviii), "2 Cor. ii. 14" (= 1 Cor.), "Prov. viii. 12" (= 22).
