@@ -9,6 +9,9 @@ General (all fathers2 imports)
   `web/2006id_/http://www.ccel.org:80/fathers2/<VOL>/footnote/fnNNN.htm`. They are a fallback witness for notes when
   ThML is garbled.
 - Print small caps (MSS., chapter-opening words) → normal case.
+- The auto-applied "split"/"spacing" hunks carry CCEL's own spacing ("( Matt. x. 38 );") and its page-break word splits
+  ("impos sible"): check them before building and set those back to ours (a hand fix or a packet entry, which a
+  re-run of merge.py keeps).
 - Backtick opening quotes (`` `word ``) make most of analyze's hunks (CCEL drops the opening quote): drop those
   hunks from the packets before launching adjudicators (keep their ids in the WD), settle them with one hand fix
   per file (backtick → '), and give the adjudicators only the rest; check the leftover text-only hunks first. It cut one work's review items by ~80%.
@@ -48,6 +51,15 @@ happened where the print sets one note number at several marks.
   the first unmapped: fix `analysis.json` refmap/missing_markers by hand before the build. Shared ours/CCEL errors
   (booty/body, ties/lies, hear/bear, a lost "enjoined") surfaced only in a word diff of the build against the leaf
   OCR, filtered to in-vocabulary one-word replacements and short insertions (column interleaving makes the rest noise).
+
+npnf114 (Chrysostom, Homilies on St. John and Hebrews, 1890) — scan `selectlibraryofn14auguuoft`, leaf = printed page
++ 20; its right page edge cuts line-final words, which fathers2 also lost ("know that [I] am"). A second, independent
+OCR of the print is `aselectlibraryof14unknuoft` (or `homiliesongospel0014john`): the djvu texts prep caches for this
+volume (`selectlibraryofn14scha`, `nicenepostnicene0014chaf`, `cu31924090834221`) are NPNF2-14, not this volume.
+- Homilies on St. John (88 files, collated 2026-12-03 by 8 leads, brief standardization/collate/CHRYS_JOHN_LEAD_BRIEF.md):
+  leaf ranges set per homily from its first and last words, each end capped at the next homily's start (the doxology
+  phrases repeat). The print omits some section numbers (no [1.] in Homily 2, no [2.] in 22, 72, 77, no [3.] in 13 and
+  86, only [3.] in 35). fathers2 doubles LXX references ("(Jer. xiii. 23, Jer. xiii. 23 LXX.)").
 
 npnf204 (Athanasius, Select Works and Letters; Newman/Robertson 1892) — scan `niceneandpostnic04unknuoft` (1891),
 leaf = printed page + 93 or + 94 (it drifts: Discourse 1 opens on n399 = p. 305; `--text` and the image can be one
