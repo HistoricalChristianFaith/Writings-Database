@@ -143,3 +143,17 @@ Book 2 collated 2026-12-02 (one adjudicator, one reviewer). config.json's page e
   "heavens", a stray opening quote in the Sibyl's verses, a lost comma), and ligatures flattened (Cœnus, Phœnicia).
 - The print itself marks one note twice (Book 2 note 7, after "holy churches" and "heresies"): ours keeps two
   identical notes (32, 33).
+
+npnf210 (Ambrose, Select Works and Letters; de Romestin 1896) — scan `selectlibraryofn10schauoft`, leaf = printed
+page + 31 (prep's page map and `leaf.py --find` labels read one too low); extra OCRs `selectlibraryof189010scha`,
+`nicenepostnicene10unknuoft`. Exposition of the Christian Faith Books 1-5 collated 2026-12-03 (five leads, one per
+Book, each adjudicating its own packet; brief: standardization/collate/AMBROSE_FAITH_LEAD_BRIEF.md). prep blew Book
+3's leaf range wide (n120-520): set it from neighbours (n273-293).
+- No em dashes in fathers2; nested quotations garbled as `` `…0' ``; beta-code and transliterated Greek in body and
+  notes (the print sets body Greek in italic Greek: read it off the image).
+- Each chapter opens with an italic synopsis whose italics often close early (at an emphasised word or a note mark).
+- The print skips §107 (Book 3) and §117 (Book 4); it numbers Book 2 §§92-93 as "93", "92" and Book 3 §87 as "67".
+  It has its own typos ("cutsom", stray/unmatched quotes, misnumbered note references): many look like OCR but
+  are in every scan.
+- Shared ours/CCEL errors are frequent ("everlasting doom" = doors, "all/an", "be/he", lost "there", "us", "true");
+  ThML drops words in notes and writes the Chi-Rho glyph as "Χρ". analyze reads adjacent marks ("²,³") as drift.
