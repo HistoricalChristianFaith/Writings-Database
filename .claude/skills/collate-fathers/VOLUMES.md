@@ -218,6 +218,8 @@ Book, each adjudicating its own packet; brief: standardization/collate/AMBROSE_F
   Greek italics there; notes "identical to ThML (plain text)" lose italics and dashes (the build restores ThML's).
   The scan's right edge is cut on n173 and n189 (the extra OCRs have the words). Print note slips: "Cor. v. 21",
   "[cxxviii.]", "Luke iv. 16", "Isa. xlii. 12 ff." (= xlviii), "2 Cor. ii. 14" (= 1 Cor.), "Prov. viii. 12" (= 22).
+- Concerning the Mysteries (n348-n356, 9 chapters) collated 2026-12-03 without packet agents: only 11 hunks, but CCEL shares the
+  lost colon in section 36 and the print's misprints (48 numbered 49, notes Ps. lxxxviii. 25 = lxxviii., 1 Cor. v. 18 = 2 Cor. iv.).
 
 npnf209 (Hilary of Poitiers, John of Damascus; Watson/Pullan 1899) — scan `selectlib09oxfo` (prep's pick, 10/12), no extra
 OCR; leaf = printed page + 103 for most of On the Trinity (+104 in Books 9-10: check on the image; prep's page map and
