@@ -133,3 +133,13 @@ detector picks anf10 (CCEL's anf10 is only the bibliography/index: "download loo
   CCEL were frequent (lost words at line breaks: "came" for "became"; "faithfulness" for "faithless").
 - The token diff can't see a space inside italics before a closing quote (`Him, </i>"`): grep `\s</i>"` and fix
   by hand ("hand" regex) after building.
+
+## anf02 (Ante-Nicene Fathers vol. 2)
+Scan `antenicenefather02robe` (1913 reprint), extra OCR `antenicenefather0002unse_j9t6`. Theophilus, To Autolycus
+Book 2 collated 2026-12-02 (one adjudicator, one reviewer). config.json's page estimate is one off (leaf n107 = p. 94).
+- Chapter headings lost into the running text ("…engaged. Chap. VII.-Fabulous Heathen Genealogies.") don't show as
+  missing heads beyond the noise of 41 "CCEL headings not found" (ours spaced `Chapter I.-`): grep each chapter number.
+- The reviewer found many errors shared by ours and CCEL ("loves" for "lovers", "spoke" for "spake", "heaven" for
+  "heavens", a stray opening quote in the Sibyl's verses, a lost comma), and ligatures flattened (Cœnus, Phœnicia).
+- The print itself marks one note twice (Book 2 note 7, after "holy churches" and "heresies"): ours keeps two
+  identical notes (32, 33).
