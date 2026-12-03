@@ -74,6 +74,7 @@ n252-n504 by stray phrase hits and was set by hand (n440-n487).
   "58." in Discourse 3 (the second "(continued)"): kept.
 - Newman's long notes were truncated at their first Greek word; ThML has them whole but with broken entities
   (`υἱ&amp; 231·ν`): read the Greek off the image. analyze mis-mapped repeated words ("save the Son", Discourse 2).
+- Defence of His Flight (n348-n358, leaf = printed page + 93; prep's range was blown to n396) collated 2026-12-03.
 
 npnf208 (Basil) — scan `niceneandpostnic08unknuoft` (1895), leaf = printed page + 86; extra OCRs
 `selectlibraryofn08scha`, `selectlibraryofn0008phil_q3e0`. ThML notes have many broken Greek entities/typos, so
