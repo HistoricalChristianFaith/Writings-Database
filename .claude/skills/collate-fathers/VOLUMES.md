@@ -143,6 +143,10 @@ Book 2 collated 2026-12-02 (one adjudicator, one reviewer). config.json's page e
   "heavens", a stray opening quote in the Sibyl's verses, a lost comma), and ligatures flattened (Cœnus, Phœnicia).
 - The print itself marks one note twice (Book 2 note 7, after "holy churches" and "heresies"): ours keeps two
   identical notes (32, 33).
+- Clement, Who is the Rich Man that Shall Be Saved? (n604-n617; translator line on the half-title n603) collated
+  2026-12-03. analyze reported no run-in sections, yet VII and VIII ran into VI's paragraph in ours AND CCEL: read the
+  print's paragraphing at every section number. The reviewer's full read found six more slips CCEL shares ("shall" for
+  "shalt", a dropped "by" in "passed by by", punctuation); the print's own note "Matt. v. 9" is Matt. v. 29.
 
 npnf210 (Ambrose, Select Works and Letters; de Romestin 1896) — scan `selectlibraryofn10schauoft`, leaf = printed
 page + 31 (prep's page map and `leaf.py --find` labels read one too low); extra OCRs `selectlibraryof189010scha`,
