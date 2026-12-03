@@ -186,6 +186,11 @@ detector picks anf10 (CCEL's anf10 is only the bibliography/index: "download loo
   CCEL were frequent (lost words at line breaks: "came" for "became"; "faithfulness" for "faithless").
 - The token diff can't see a space inside italics before a closing quote (`Him, </i>"`): grep `\s</i>"` and fix
   by hand ("hand" regex) after building.
+- Origen's Commentary on John Books 1, 2, 4, 5, 6 collated 2026-12-03 (conventions:
+  standardization/collate/ORIGEN_JOHN_CONVENTIONS.md). Our Book 6 was cut off mid-word in section 29 (a tail lost in the
+  fathers2 import): compare a file's last section and its length with CCEL's before analyzing, since analyze only sees
+  the range our text covers. A note on the NEXT book's title can land at the end of a file's range: take it out of
+  analysis.json (th_hi, thml_only, missing_markers, items), or build inserts it.
 
 ## anf02 (Ante-Nicene Fathers vol. 2)
 Scan `antenicenefather02robe` (1913 reprint), extra OCR `antenicenefather0002unse_j9t6`. Theophilus, To Autolycus
