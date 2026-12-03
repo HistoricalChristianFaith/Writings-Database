@@ -9,6 +9,16 @@ General (all fathers2 imports)
   `web/2006id_/http://www.ccel.org:80/fathers2/<VOL>/footnote/fnNNN.htm`. They are a fallback witness for notes when
   ThML is garbled.
 - Print small caps (MSS., chapter-opening words) → normal case.
+- Backtick opening quotes (`` `word ``) make most of analyze's hunks (CCEL drops the opening quote): drop those
+  hunks from the packets before launching adjudicators (keep their ids in the WD), settle them with one hand fix
+  per file (backtick → '), and give the adjudicators only the rest; check the leftover text-only hunks first. It cut one work's review items by ~80%.
+- The diff can't see errors CCEL shares with ours ("it has" for "it is", a dropped "a", a stray period, a heading's
+  note mark moved to its end); reviewers catch some near their sampled items. After building, word-diff the text
+  against BOTH djvu OCRs of the print: a reading the two agree on against ours is a shared error to check on the image.
+- After the build, check `unicodedata.is_normalized('NFC', …)`: notes rebuilt from ThML can carry oxia Greek.
+- prep refuses a file whose first version's header lacks `fathers2/<VOL>/` (the 2024 "augustine part 1" import of
+  NPNF1-1, though its links show `npnf1-01-NN.htm`): call `prep.main()` from a scratch script with `detect_vol`
+  patched, with `--vol` and `--scan`, and set the leaf ranges by hand.
 
 anf05 (Novatian etc.) — scans `antenicenefather05robeuoft` (+ `antenicenefather05robe`); leaf = printed page + 11.
 
@@ -32,8 +42,7 @@ leaf = printed page + 93 or + 94 (it drifts: Discourse 1 opens on n399 = p. 305;
 apart); extra OCR `selectlibraryofn0004henr`. Four Discourses Against the Arians 1-4 collated 2026-12-03 by four
 leads (brief: standardization/collate/ATHAN_ARIANS_LEAD_BRIEF.md); prep's leaf range for Discourse 2 was blown to
 n252-n504 by stray phrase hits and was set by hand (n440-n487).
-- ~2,200 of the ~2,600 body hunks were only our backtick opening quote (`` `word `` vs CCEL `word`): they were dropped
-  from the packets (ids in WD/backtick_hunks.json) and settled by one hand fix (backtick → ') per file.
+- ~2,200 of the ~2,600 body hunks were backtick-only (General; ids in WD/backtick_hunks.json).
 - A space stands between every note marker and the punctuation after it (`</sup> ,'`), where the print has none:
   one regex hand fix per file.
 - Chapters can begin inside a section: the print prints "22 (continued)." after the heading (italic "continued"),
