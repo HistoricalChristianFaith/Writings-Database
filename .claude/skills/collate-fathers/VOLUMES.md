@@ -116,3 +116,20 @@ npnf206 (Jerome, Letters and Select Works; Fremantle 1893) — scan `selectlibra
   soon after"): review them too.
 - The print sometimes sets one note number on two marks sharing one note; ThML splits it into two notes.
 - "R. V."/"R.V." spacing varies note by note. build.py does not turn "--" into "—" in custom note texts (hand fix).
+
+anf09 (Menzies' Additional Volume: Gospel of Peter … Origen on John and Matthew) — CCEL code **anf09**; prep's
+detector picks anf10 (CCEL's anf10 is only the bibliography/index: "download looks wrong (too small)"): pass
+`--vol anf09`. Scan `antenicenefather09robeuoft` (prep's discovery finds nothing: pass `--scan`), leaf = printed page
++ 9 (prep's `page_numbers` and `leaf.py --find` labels read 3 too LOW); extra OCRs `antenicenefather09robe`,
+`antenicenefather0000alla`. Origen's Commentary on Matthew Books 1, 2, 10-14 collated 2026-12-02 by three leads
+(brief: standardization/collate/ORIGEN_MATTHEW_LEAD_BRIEF.md); leaf ranges set by hand (Book 13's was blown to n127).
+- `<h2>N. Title.</h2>` section headings: analyze's "numbered sections run in" lines are false alarms.
+- No real drift; the "swapped" notes were notes copying the previous note's text (Book 12: 7, Book 14 n. 49), plus
+  lost markers (Book 10 Ezek. xviii. 17-22; Book 13 Matt. xviii. 20, Tit. iii. 5; Book 14's last note). analyze
+  mis-mapped repeated contexts ("let him die the death", Book 11): fix analysis.json by hand.
+- The 2026-09 SPIonic conversion left beta-code and mis-converted Greek in the notes ("upandroj", "kosmoj",
+  "συμφθνησωσιν"); ThML has only transliterations, so read the Greek off the image.
+- The print sets "Or" italic and "Cf." roman in notes (ThML has them the other way round). Errors shared by ours and
+  CCEL were frequent (lost words at line breaks: "came" for "became"; "faithfulness" for "faithless").
+- The token diff can't see a space inside italics before a closing quote (`Him, </i>"`): grep `\s</i>"` and fix
+  by hand ("hand" regex) after building.
