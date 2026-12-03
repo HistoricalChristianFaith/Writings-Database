@@ -194,3 +194,20 @@ Book, each adjudicating its own packet; brief: standardization/collate/AMBROSE_F
   Greek italics there; notes "identical to ThML (plain text)" lose italics and dashes (the build restores ThML's).
   The scan's right edge is cut on n173 and n189 (the extra OCRs have the words). Print note slips: "Cor. v. 21",
   "[cxxviii.]", "Luke iv. 16", "Isa. xlii. 12 ff." (= xlviii), "2 Cor. ii. 14" (= 1 Cor.), "Prov. viii. 12" (= 22).
+
+npnf209 (Hilary of Poitiers, John of Damascus; Watson/Pullan 1899) — scan `selectlib09oxfo` (prep's pick, 10/12), no extra
+OCR; leaf = printed page + 103 for most of On the Trinity (+104 in Books 9-10: check on the image; prep's page map and
+`leaf.py --find` labels read one low). Legible crops for accents: `archive.org/download/selectlib09oxfo/page/nNNN_w4000.jpg`.
+On the Trinity, Books 1-12, collated 2026-12-03 by seven leads (brief standardization/collate/HILARY_TRINITY_LEAD_BRIEF.md);
+prep's leaf ranges for Books 6, 8, 9, 10, 12 were blown wide by stray hits and set by hand from each Book's first words.
+- The scan carries pencil and ink underlining and ticks that read as commas or dashes in the OCR, and some per-leaf OCR
+  skips pencil-marked passages: read doubtful punctuation on the image.
+- A space stands between every note marker and the punctuation after it (`</sup> .`): one regex hand fix per file.
+- ThML italicizes "Ib." in the notes where the print sets it roman (hand fix per file); ThML notes also carry dropped
+  words and wrong quote marks, so proof the "identical" notes too.
+- The print numbers some notes "9a", "6a"; ThML expands "See note 9." into a duplicate of the earlier note.
+- The print sets verse ranges in notes with an en/em dash ("8—16"); kept as hyphens (house form).
+- Errors shared by ours and CCEL are frequent (spoke/spake, begot/begat, impossible/impassible, dropped doubled words,
+  lost commas): a word diff against the scan's OCR finds them. Books 1 and 7 opened "I." (small caps); Book 9 §58 was
+  "58 " with no period. Book 7 §§22-41 had been restored from CCEL in 2026 (bae60015c) and carried CCEL's errors.
+- The automatic dash fix skips a dash followed by `<i>`: expect a manual list.
