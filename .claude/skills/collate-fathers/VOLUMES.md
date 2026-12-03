@@ -27,6 +27,21 @@ happened where the print sets one note number at several marks.
   dropped doubled words ("that that", "had had"), lost clauses (Sermons 77 §9, 84) and commas. A note mark can sit
   on a section number ("27.<sup>…" in Sermon 21, which analyze then misses as a section start).
 
+npnf204 (Athanasius, Select Works and Letters; Newman/Robertson 1892) — scan `niceneandpostnic04unknuoft` (1891),
+leaf = printed page + 93 or + 94 (it drifts: Discourse 1 opens on n399 = p. 305; `--text` and the image can be one
+apart); extra OCR `selectlibraryofn0004henr`. Four Discourses Against the Arians 1-4 collated 2026-12-03 by four
+leads (brief: standardization/collate/ATHAN_ARIANS_LEAD_BRIEF.md); prep's leaf range for Discourse 2 was blown to
+n252-n504 by stray phrase hits and was set by hand (n440-n487).
+- ~2,200 of the ~2,600 body hunks were only our backtick opening quote (`` `word `` vs CCEL `word`): they were dropped
+  from the packets (ids in WD/backtick_hunks.json) and settled by one hand fix (backtick → ') per file.
+- A space stands between every note marker and the punctuation after it (`</sup> ,'`), where the print has none:
+  one regex hand fix per file.
+- Chapters can begin inside a section: the print prints "22 (continued)." after the heading (italic "continued"),
+  once nothing at all (Discourse 2, Chapter XXII inside §72). The print prints two "18." in Discourse 2 and two
+  "58." in Discourse 3 (the second "(continued)"): kept.
+- Newman's long notes were truncated at their first Greek word; ThML has them whole but with broken entities
+  (`υἱ&amp; 231·ν`): read the Greek off the image. analyze mis-mapped repeated words ("save the Son", Discourse 2).
+
 npnf208 (Basil) — scan `niceneandpostnic08unknuoft` (1895), leaf = printed page + 86; extra OCRs
 `selectlibraryofn08scha`, `selectlibraryofn0008phil_q3e0`. ThML notes have many broken Greek entities/typos, so
 check them against the print. The print uses "subnumeration" (unhyphenated) in running text, ". . ." ellipses, and
