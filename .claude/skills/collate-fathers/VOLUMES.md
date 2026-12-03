@@ -20,6 +20,13 @@ General (all fathers2 imports)
   NPNF1-1, though its links show `npnf1-01-NN.htm`): call `prep.main()` from a scratch script with `detect_vol`
   patched, with `--vol` and `--scan`, and set the leaf ranges by hand.
 
+anf01 (Apostolic Fathers, Justin, Irenaeus) — scan `antenicenefather01robe`, no extra OCR; leaf = printed page + 17
+(`leaf.py --find` labels read 7 low). Dialogue with Trypho (n211-n287) collated 2026-12-03 (one lead, brief
+standardization/collate/JUSTIN_DIALOGUE_LEAD_BRIEF.md): its file carried a duplicate Discourse to the Greeks after the
+last chapter (removed before prep). Backtick-only and Title-Case-heading hunks (~900 of 1,360) were filtered out of
+the packets first. The build's automatic dash hunks bring CCEL's SPACED dashes (` -- `): close them up. ThML Greek
+has oxia accents and a separate breathing mark before capitals (NFC + hand fixes).
+
 anf05 (Novatian etc.) — scans `antenicenefather05robeuoft` (+ `antenicenefather05robe`); leaf = printed page + 11.
 
 npnf105 (Augustine, Anti-Pelagian) — scan id is MISLABELED `psychologybriefe05jameuoft` (really NPNF1 v5, 1887);
