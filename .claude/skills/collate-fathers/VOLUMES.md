@@ -43,6 +43,11 @@ happened where the print sets one note number at several marks.
   Errors shared by ours and CCEL are frequent: "thou shall/will" for the print's "shalt/wilt", "thee" for "time",
   dropped doubled words ("that that", "had had"), lost clauses (Sermons 77 §9, 84) and commas. A note mark can sit
   on a section number ("27.<sup>…" in Sermon 21, which analyze then misses as a section start).
+- Our Lord's Sermon on the Mount (Book 1 = leaves n19-50, Book 2 = n50-80; prep's ranges were wrong for both). Where
+  one note number is printed at two marks (Book 2, p. 52), analyze maps the second mark to the first note and leaves
+  the first unmapped: fix `analysis.json` refmap/missing_markers by hand before the build. Shared ours/CCEL errors
+  (booty/body, ties/lies, hear/bear, a lost "enjoined") surfaced only in a word diff of the build against the leaf
+  OCR, filtered to in-vocabulary one-word replacements and short insertions (column interleaving makes the rest noise).
 
 npnf204 (Athanasius, Select Works and Letters; Newman/Robertson 1892) — scan `niceneandpostnic04unknuoft` (1891),
 leaf = printed page + 93 or + 94 (it drifts: Discourse 1 opens on n399 = p. 305; `--text` and the image can be one
