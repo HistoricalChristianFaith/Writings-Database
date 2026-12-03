@@ -149,6 +149,10 @@ standardization/collate/TRINITY_LEAD_BRIEF.md); prep's leaf ranges were blown wi
 - ThML's range overlaps at Book edges: a Book's "missing marker" for the first ThML note in range is usually the
   previous Book's last note (Books 7, 8, 12). Several identical notes ("Unum/Unus", Book 4) and repeated contexts
   (Book 1, "whom the world cannot receive") fool analyze's matcher: fix the mapping in analysis.json by hand.
+- Of Holy Virginity (leaves n426-n447, collated 2026-12-03): the treatise's refrains made analyze report 90 drifted
+  markers where all 195 paired with ThML in order; compare the words before each marker before believing a drift count.
+  The 1886 djvu text is double-spaced (collapse spaces before searching). The 1847 Oxford edition of the same
+  translations (`seventeenshorttr00augu`) settles print typos in the Moral Treatises.
 - Beta-code and transliterated Greek in Shedd's "—W. G. T. S." notes and the body (ousia, eusebeia, teletai).
 - Print quirks kept: Books 2 and 8 print no "1." on the Preface; Book 4 prints "22.—although" (a section starting
   mid-sentence after a heading); Book 2 printed two "26." (the second corrected to 27).
