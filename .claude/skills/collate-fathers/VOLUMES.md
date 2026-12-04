@@ -270,5 +270,4 @@ npnf214 (The Seven Ecumenical Councils; Percival 1900) — scan `selectlibraryof
 letters to Nestorius (n238-n239, n242-n246) collated 2026-12-03; prep's leaf range for the second was n202-n248.
 - The mirror put canons and anathematisms on separate pages, and the import kept only the first: Cyril's Anathematisms
   and the canons of Nicaea, Ephesus, Constantinople 381 and the Quinisext Council were rebuilt from ThML 2026-12-04;
-  Ancyra XX-XXV and Chalcedon XXIX-XXX were appended. Ancyra's and Chalcedon's earlier canons are still the
-  uncollated fathers2 text.
+  so were Ancyra's and Chalcedon's canons, which had lost their last ones.
