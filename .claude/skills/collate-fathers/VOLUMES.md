@@ -142,6 +142,15 @@ No extra OCRs (the other archive.org copies 403/401). Orations 4 and 5 and the I
   body text (Cant. "xi." → ii. 15, "Cor. xvii. 7" → 2 Cor. xii. 7). New Advent modernizes spelling ("today",
   "yourself"), so it is useless for hyphenation questions; CCEL is the better comparison.
 
+npnf102 (Augustine, City of God and Christian Doctrine; Dods 1887) — scan `bwb_T3-CBR-001_2` (page image leaf =
+printed page + 19, OCR text leaf + 20); extra OCRs `aselectlibrary02unknuoft`, `aselectlibraryof02unknuoft`,
+`selectlibraryofn02auguuoft`. City of God Books 11-22 collated 2026-12-03 by five leads (brief
+standardization/collate/CITY_OF_GOD_LEAD_BRIEF.md); Books 1-10 not yet.
+- Project Gutenberg's transcription of Dods's 1871 edition (45304, 45305; archive.org mirrors `thecityofgodvolu45304gut`)
+  differs from the print in ~40 words a Book: word-diffing ours against it, each difference voted on by the OCRs, finds
+  the errors CCEL shares. It misses headings, italics, capitals, quotation marks and dashes: compare those separately.
+- Books 13-15 were cut off mid-sentence (restored from ThML); analyze takes each Book's first or last note from its neighbour.
+
 npnf103 (Augustine, On the Trinity) — scan `bwb_W9-DJJ-988_3` (prep's pick, 12/12), extra OCR
 `aselectlibraryof03unknuoft` (the 1886 printing); leaf = printed page + 9 (prep's page_numbers map and `leaf.py
 --find` labels are one too low). The 15 Book files collated 2026-12-01 by per-Book lead agents (brief:
