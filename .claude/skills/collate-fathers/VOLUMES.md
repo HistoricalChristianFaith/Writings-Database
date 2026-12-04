@@ -214,6 +214,11 @@ Book 2 collated 2026-12-02 (one adjudicator, one reviewer). config.json's page e
   2026-12-03. analyze reported no run-in sections, yet VII and VIII ran into VI's paragraph in ours AND CCEL: read the
   print's paragraphing at every section number. The reviewer's full read found six more slips CCEL shares ("shall" for
   "shalt", a dropped "by" in "passed by by", punctuation); the print's own note "Matt. v. 9" is Matt. v. 29.
+- Clement, The Instructor Books 1-3 (n222-n249, n250-n283, n284-n309; leaf = page + 13) collated 2026-12-04 (three leads, brief
+  standardization/collate/CLEMENT_INSTRUCTOR_LEAD_BRIEF.md). Best witness for any Clement work: OCRs of the 1867 Edinburgh printing
+  of the same translation (ANCL IV, XII: single column; `writingsofclemen01clem`), voted against the ANF's OCRs by
+  `clement_wit.py` (the ANF editor revised Wilson in places: keep those). Notes that repeat a neighbour's text: 41, 257, 271 in
+  Book 2, nine in Book 3 (CCEL shares some). Leads running together must use their own scratch filenames (two wrote `hand.py`).
 
 npnf210 (Ambrose, Select Works and Letters; de Romestin 1896) — scan `selectlibraryofn10schauoft`, leaf = printed
 page + 31 (prep's page map and `leaf.py --find` labels read one too low); extra OCRs `selectlibraryof189010scha`,
