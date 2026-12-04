@@ -268,6 +268,7 @@ prep's leaf ranges for Books 6, 8, 9, 10, 12 were blown wide by stray hits and s
 npnf214 (The Seven Ecumenical Councils; Percival 1900) — scan `selectlibraryof189014scha`, leaf = printed page + 41
 (`leaf.py --find` labels read 5 low); extra OCRs `selectlibraryofn14scha`, `selectlibraryofn14schauoft`. Cyril's two
 letters to Nestorius (n238-n239, n242-n246) collated 2026-12-03; prep's leaf range for the second was n202-n248.
-- The mirror put each canon or anathematism on its own page, and the import kept only the first: Cyril's
-  Anathematisms and the canons of Nicaea and Ephesus were rebuilt from ThML 2026-12-04. Still cut short: Constantinople
-  381 (1 of 7 canons), the Quinisext Council (6 of 102), Ancyra (19 of 25) and Chalcedon (28 of 30).
+- The mirror put canons and anathematisms on separate pages, and the import kept only the first: Cyril's Anathematisms
+  and the canons of Nicaea, Ephesus, Constantinople 381 and the Quinisext Council were rebuilt from ThML 2026-12-04;
+  Ancyra XX-XXV and Chalcedon XXIX-XXX were appended. Ancyra's and Chalcedon's earlier canons are still the
+  uncollated fathers2 text.
