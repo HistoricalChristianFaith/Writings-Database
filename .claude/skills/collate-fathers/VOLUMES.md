@@ -262,4 +262,4 @@ npnf214 (The Seven Ecumenical Councils; Percival 1900) — scan `selectlibraryof
 letters to Nestorius (n238-n239, n242-n246) collated 2026-12-03; prep's leaf range for the second was n202-n248.
 - The mirror put each canon or anathematism on its own page, and the import kept only the first: Cyril's
   Anathematisms and the canons of Nicaea and Ephesus were rebuilt from ThML 2026-12-04. Still cut short: Constantinople
-  381 (1 of 7 canons) and the Quinisext Council (6 of 102).
+  381 (1 of 7 canons), the Quinisext Council (6 of 102), Ancyra (19 of 25) and Chalcedon (28 of 30).
