@@ -150,6 +150,9 @@ standardization/collate/CITY_OF_GOD_LEAD_BRIEF.md); Books 1-10 not yet.
   differs from the print in ~40 words a Book: word-diffing ours against it, each difference voted on by the OCRs, finds
   the errors CCEL shares. It misses headings, italics, capitals, quotation marks and dashes: compare those separately.
 - Books 13-15 were cut off mid-sentence (restored from ThML); analyze takes each Book's first or last note from its neighbour.
+- On Christian Doctrine Books 1-4 (leaves n538-n616) collated 2026-12-04 by two leads (brief
+  standardization/collate/CHRISTIAN_DOCTRINE_LEAD_BRIEF.md); the Preface had to be restored from ThML. Four lost runs of
+  words are missing from CCEL too. The single-column 1873 edition (`onchristiandoctr00augu`) diffs cleanly against ours.
 
 npnf103 (Augustine, On the Trinity) — scan `bwb_W9-DJJ-988_3` (prep's pick, 12/12), extra OCR
 `aselectlibraryof03unknuoft` (the 1886 printing); leaf = printed page + 9 (prep's page_numbers map and `leaf.py
