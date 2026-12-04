@@ -256,3 +256,7 @@ prep's leaf ranges for Books 6, 8, 9, 10, 12 were blown wide by stray hits and s
   lost commas): a word diff against the scan's OCR finds them. Books 1 and 7 opened "I." (small caps); Book 9 §58 was
   "58 " with no period. Book 7 §§22-41 had been restored from CCEL in 2026 (bae60015c) and carried CCEL's errors.
 - The automatic dash fix skips a dash followed by `<i>`: expect a manual list.
+
+npnf214 (The Seven Ecumenical Councils; Percival 1900) — scan `selectlibraryof189014scha`, leaf = printed page + 41
+(`leaf.py --find` labels read 5 low); extra OCRs `selectlibraryofn14scha`, `selectlibraryofn14schauoft`. Cyril's two
+letters to Nestorius (n238-n239, n242-n246) collated 2026-12-03; prep's leaf range for the second was n202-n248.
