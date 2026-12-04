@@ -222,6 +222,10 @@ Book 2 collated 2026-12-02 (one adjudicator, one reviewer). config.json's page e
   of the same translation (ANCL IV, XII: single column; `writingsofclemen01clem`), voted against the ANF's OCRs by
   `clement_wit.py` (the ANF editor revised Wilson in places: keep those). Notes that repeat a neighbour's text: 41, 257, 271 in
   Book 2, nine in Book 3 (CCEL shares some). Leads running together must use their own scratch filenames (two wrote `hand.py`).
+- Clement, The Stromata Books 1, 2, 5, 6, 7 (n312-n354, n360-n392, n457-n489, n493-n533, n536-n569) collated 2026-12-04 (five leads, brief
+  standardization/collate/CLEMENT_STROMATA_LEAD_BRIEF.md; Books 3, 4 and 8 not). `clement_strom_wit.py` is `clement_wit.py` with the 1867 printing's
+  second volume (`writingsofclemen02clem`) for Books 2-8. The ANF editor's Elucidations follow each Book: drop their notes from `analysis.json` before
+  building. Our Book 6 had lost a line that CCEL has.
 
 npnf210 (Ambrose, Select Works and Letters; de Romestin 1896) — scan `selectlibraryofn10schauoft`, leaf = printed
 page + 31 (prep's page map and `leaf.py --find` labels read one too low); extra OCRs `selectlibraryof189010scha`,
