@@ -69,14 +69,40 @@
    "nicenepostnicene10unknuoft"
   ]
  },
+ "anf01": {
+  "id": "antenicenefather01robe",
+  "extra_ocr": []
+ },
  "npnf204": {
   "id": "niceneandpostnic04unknuoft",
   "extra_ocr": [
    "selectlibraryofn0004henr"
   ]
  },
+ "npnf213": {
+  "id": "selectlibraryofn13schaff",
+  "extra_ocr": [
+   "selectlibraryofn13scha",
+   "cu31924092898653"
+  ]
+ },
  "npnf209": {
   "id": "selectlib09oxfo",
   "extra_ocr": []
+ },
+ "npnf114": {
+  "id": "selectlibraryofn14auguuoft",
+  "extra_ocr": []
+ },
+ "npnf102": {
+  "id": "bwb_T3-CBR-001_2",
+  "extra_ocr": []
+ },
+ "npnf214": {
+  "id": "selectlibraryof189014scha",
+  "extra_ocr": [
+   "selectlibraryofn14scha",
+   "selectlibraryofn14schauoft"
+  ]
  }
 }
