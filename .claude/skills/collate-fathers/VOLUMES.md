@@ -211,6 +211,13 @@ npnf206 (Jerome, Letters and Select Works; Fremantle 1893) — scan `selectlibra
   impression with revised wording (Book 3 §17): treat their disagreements as edition differences; our scan and
   `selectlibraryofn06scha` agree. The print can drop the period after a note's book abbreviation ("Deut xviii.").
 
+anf08 (Twelve Patriarchs, Excerpts and Epistles, Clementina, Apocrypha, …) — scan `antenicenefather08robeuoft`, leaf = printed
+page + 13 (prep's `page_numbers` read one low); no extra OCR. prep's leaf range ran two leaves wide each side: set it from the
+work's first and last words. Clement's Selections from the Prophetic Scriptures (pp. 43-50, filed under Clement) collated
+2026-12-08: the ThML range spills into the neighbouring works (the editor's notice before, Two Epistles Concerning
+Virginity after), so the first and last hunks are "ours"; the print reuses one note number at several marks (ours
+repeats the note); five commas were wrong in ours and CCEL alike (found by the reviewer, not the diff).
+
 anf09 (Menzies' Additional Volume: Gospel of Peter … Origen on John and Matthew) — CCEL code **anf09**; prep's
 detector picks anf10 (CCEL's anf10 is only the bibliography/index: "download looks wrong (too small)"): pass
 `--vol anf09`. Scan `antenicenefather09robeuoft` (prep's discovery finds nothing: pass `--scan`), leaf = printed page
