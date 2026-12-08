@@ -30,6 +30,17 @@ last chapter (removed before prep). Backtick-only and Title-Case-heading hunks (
 the packets first. The build's automatic dash hunks bring CCEL's SPACED dashes (` -- `): close them up. ThML Greek
 has oxia accents and a separate breathing mark before capitals (NFC + hand fixes).
 
+anf04 (Tertullian IV, Minucius Felix, Commodian, Origen) — scan `antenicenefather0004unse_k0t2`, leaf = printed page
++ 11 (prep's `page_numbers` and `leaf.py --find` labels read one low); extra OCR `antenicenefather0004reva_q8u8` only.
+Origen's De Principiis Preface and Books 1-3 collated 2026-12-08 by three leads (brief
+standardization/collate/ORIGEN_PRINCIPIIS_LEAD_BRIEF.md); Book 4 is CCEL's restored text, not fathers2 (no collation).
+- `ocrvote.py`'s 55% slice drops this work: slice the extra OCR to the work's own text in a private copy.
+- Book 3 Chapter I prints Rufinus's Latin and the Greek in parallel columns; ours alternates Latin/Greek sections, while
+  CCEL's txt and ThML run the whole Latin chapter, then the Greek (analyze: 255 "drifted" markers). Give that WD
+  copies of the CCEL txt/xml interleaved section by section (config `txt`/`xml`): drift fell to 19 real ones. fathers2
+  had pasted half the Latin §14 into the Greek §14, and lost both column labels from the headings.
+- Errors shared by ours and CCEL were frequent (19 in Book 1: confined/confirmed, requiting/requiring, cloned/clotted).
+
 anf05 (Novatian etc.) — scans `antenicenefather05robeuoft` (+ `antenicenefather05robe`); leaf = printed page + 11.
 
 npnf105 (Augustine, Anti-Pelagian) — scan id is MISLABELED `psychologybriefe05jameuoft` (really NPNF1 v5, 1887);
