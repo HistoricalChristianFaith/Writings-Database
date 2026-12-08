@@ -72,6 +72,15 @@ volume (`selectlibraryofn14scha`, `nicenepostnicene0014chaf`, `cu31924090834221`
   phrases repeat). The print omits some section numbers (no [1.] in Homily 2, no [2.] in 22, 72, 77, no [3.] in 13 and
   86, only [3.] in 35). fathers2 doubles LXX references ("(Jer. xiii. 23, Jer. xiii. 23 LXX.)").
 
+npnf203 (Theodoret, Jerome, Gennadius, Rufinus; Jackson's Theodoret 1892) — scan `selectlibraryofn03schauoft`, leaf =
+printed page + 19 (prep's page map reads one high); extra OCR `selectlibraryof03scha` (the other cached djvu texts are
+other volumes; its words are double-spaced: collapse before searching). Theodoret's Dialogues (Eranistes) 1-3 collated
+2026-12-08 by three leads (brief standardization/collate/THEODORET_ERANISTES_LEAD_BRIEF.md); prep blew every leaf range
+to n178-570: set by hand (n180-201, 201-235, 235-264). Read Greek accents on `_w4000` page images.
+- fathers2 dropped the work's Prologue (pp. 160-161) from Dialogue 1; speaker labels `<i>Orth.</i>-` (sometimes no
+  period) made `<i>Orth.</i>—` by regex hand fix. fathers2 notes expand verse lists ("Rom. v. 15, Rom. v. 16") where the
+  print has "Rom. v. 15, 16." and "I. Cor." (ThML "1 Cor."); the print sets œconomy, Irenæus, ". . .".
+
 npnf204 (Athanasius, Select Works and Letters; Newman/Robertson 1892) — scan `niceneandpostnic04unknuoft` (1891),
 leaf = printed page + 93 or + 94 (it drifts: Discourse 1 opens on n399 = p. 305; `--text` and the image can be one
 apart); extra OCR `selectlibraryofn0004henr`. Four Discourses Against the Arians 1-4 collated 2026-12-03 by four
