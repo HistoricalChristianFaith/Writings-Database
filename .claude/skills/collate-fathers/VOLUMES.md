@@ -313,3 +313,17 @@ letters to Nestorius (n238-n239, n242-n246) collated 2026-12-03; prep's leaf ran
 - The mirror put canons and anathematisms on separate pages, and the import kept only the first: Cyril's Anathematisms
   and the canons of Nicaea, Ephesus, Constantinople 381 and the Quinisext Council were rebuilt from ThML 2026-12-04;
   so were Ancyra's and Chalcedon's canons, which had lost their last ones.
+
+npnf212 (Leo; Gregory the Great Part I, Barmby 1895) and npnf213 (Gregory Part II, Barmby 1898). Register of
+Epistles, 14 Book files, collated 2026-12-08 by 8 leads (brief standardization/collate/GREGORY_REGISTER_LEAD_BRIEF.md).
+- npnf212: scan `selectlibraryof189012scha`, extra OCRs `selectlibraryofn12schauoft`, `selectlibraryofn12scha`; the
+  Register (Part II pagination) has leaf = printed page + 269 (the page map and `--find` labels read one low).
+  npnf213: scan `selectlibraryofn13schaff` (page map and `_djvu.xml` 500), extras `selectlibraryofn13scha`,
+  `cu31924092898653`; leaf = printed page + 15. prep's leaf ranges were blown for most Books: set by hand.
+- The import had stopped mid-sentence in Books 5-8 (all later letters lost) and lacked Book 12: rebuilt from ThML
+  before prep. ThML-restored text carries CCEL's slips: lower-cased "Lord" for the Emperor, show/shew, lost commas.
+- fathers2 headings came as "Epistle XVI to …", "Epistle XXVI, to …", a misread "XIL", a salutation set as an
+  `<h2>`; Books 9-11 set the address as fragmented small-caps italics (`<i>TO </i>Januarius<i>, </i>…`): pre-decide
+  the TO/OF case hunks (packet 0) and rejoin each line by hand. Greeting-line italics are often inverted.
+- Barmby's notes were often truncated (Book 3's doubled when restored from ThML), but ThML has its own slips
+  ("enacted"/"exacted", "secterces"): check every note in the print. The print drops many sentence-final periods.
