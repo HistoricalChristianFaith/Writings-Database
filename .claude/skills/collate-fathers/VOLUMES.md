@@ -255,6 +255,10 @@ Book, each adjudicating its own packet; brief: standardization/collate/AMBROSE_F
   "[cxxviii.]", "Luke iv. 16", "Isa. xlii. 12 ff." (= xlviii), "2 Cor. ii. 14" (= 1 Cor.), "Prov. viii. 12" (= 22).
 - Concerning the Mysteries (n348-n356, 9 chapters) collated 2026-12-03 without packet agents: only 11 hunks, but CCEL shares the
   lost colon in section 36 and the print's misprints (48 numbered 49, notes Ps. lxxxviii. 25 = lxxviii., 1 Cor. v. 18 = 2 Cor. iv.).
+- On the Decease of His Brother Satyrus Books 1-2 (n192-n204, n205-n230) collated 2026-12-07 by two leads (brief
+  standardization/collate/AMBROSE_SATYRUS_LEAD_BRIEF.md). The print sets §§108 and 124 of Book 2 twice (kept) and two marks side by side
+  ("²³", p. 192), which analyze reports as drift. Ours and CCEL drop a doubled "that that" (seven times): the word diff
+  against the djvu OCRs missed some, the reviewer's page read caught them.
 
 npnf209 (Hilary of Poitiers, John of Damascus; Watson/Pullan 1899) — scan `selectlib09oxfo` (prep's pick, 10/12), no extra
 OCR; leaf = printed page + 103 for most of On the Trinity (+104 in Books 9-10: check on the image; prep's page map and
