@@ -181,6 +181,10 @@ npnf206 (Jerome, Letters and Select Works; Fremantle 1893) — scan `selectlibra
   soon after"): review them too.
 - The print sometimes sets one note number on two marks sharing one note; ThML splits it into two notes.
 - "R. V."/"R.V." spacing varies note by note. build.py does not turn "--" into "—" in custom note texts (hand fix).
+- Against the Pelagians Books 1 and 3 collated 2026-12-07 (brief: standardization/collate/PELAGIANS_LEAD_BRIEF.md;
+  Book 1 n491-509, Book 3 n513-526). The OCRs `selectlibraryof06scha` and `niceneandpostnic06unknuoft` are another
+  impression with revised wording (Book 3 §17): treat their disagreements as edition differences; our scan and
+  `selectlibraryofn06scha` agree. The print can drop the period after a note's book abbreviation ("Deut xviii.").
 
 anf09 (Menzies' Additional Volume: Gospel of Peter … Origen on John and Matthew) — CCEL code **anf09**; prep's
 detector picks anf10 (CCEL's anf10 is only the bibliography/index: "download looks wrong (too small)"): pass
