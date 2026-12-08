@@ -76,6 +76,20 @@ n252-n504 by stray phrase hits and was set by hand (n440-n487).
   (`υἱ&amp; 231·ν`): read the Greek off the image. analyze mis-mapped repeated words ("save the Son", Discourse 2).
 - Defence of His Flight (n348-n358, leaf = printed page + 93; prep's range was blown to n396) collated 2026-12-03.
 
+npnf205 (Gregory of Nyssa; Moore & Wilson 1893) — scan `niceneandpostnic05unknuoft`, leaf = printed page + 15
+(`leaf.py --find` labels and the scan's page map read one low); extra OCR `selectlibraryofn05scha` (1917 reprint).
+Against Eunomius Books 1-12 collated 2026-12-08 (brief standardization/collate/NYSSA_EUNOMIUS_LEAD_BRIEF.md); set
+leaf ranges by hand (prep blew several to n149-n352).
+- The untracked `standardization/collate/ocrvote.py` keeps only the last 45% of each extra OCR (`t[int(len(t)*.55):]`),
+  which drops pp. 1-~320 of this volume: slice the extra OCR to the work's own pages in a private copy.
+- `<h2>§N. <i>Summary</i></h2>` headings in our Title Case (case-only hunks dropped from the packets, as were
+  backtick-only ones); heading words themselves were often wrong ("Exam Files", "Intake", "Uncharted").
+- Lost text: Book 2 p. 105 (~150 words, 6 notes), Book 10 p. 221 (37 words). Dropped doubled "that that" in six
+  Books (some shared with CCEL); a space between every note mark and the punctuation after it.
+- The print sets one note number at two marks several times (ThML and ours keep two identical notes); the editors'
+  Psalm references are mostly KJV numbers, some Prayer-book/LXX (Ps. xl. 20 = KJV 40:17). ThML Greek has oxia
+  forms and some wrong breathings; the print misaccents genitives in -σέως.
+
 npnf208 (Basil) — scan `niceneandpostnic08unknuoft` (1895), leaf = printed page + 86; extra OCRs
 `selectlibraryofn08scha`, `selectlibraryofn0008phil_q3e0`. ThML notes have many broken Greek entities/typos, so
 check them against the print. The print uses "subnumeration" (unhyphenated) in running text, ". . ." ellipses, and
