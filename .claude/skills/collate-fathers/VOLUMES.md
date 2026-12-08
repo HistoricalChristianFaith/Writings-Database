@@ -259,6 +259,11 @@ Book, each adjudicating its own packet; brief: standardization/collate/AMBROSE_F
   standardization/collate/AMBROSE_SATYRUS_LEAD_BRIEF.md). The print sets §§108 and 124 of Book 2 twice (kept) and two marks side by side
   ("²³", p. 192), which analyze reports as drift. Ours and CCEL drop a doubled "that that" (seven times): the word diff
   against the djvu OCRs missed some, the reviewer's page read caught them.
+- On the Duties of the Clergy Books 1-3 (n32-n74, n74-n98, n98-n120) collated 2026-12-08 by three leads (brief
+  standardization/collate/AMBROSE_DUTIES_LEAD_BRIEF.md). The print sets the chapter synopses in small roman type (the files
+  keep `<i>`), skips Book 1 §§190-199 and prints "200." twice, prints Book 3 §§101 and 134 twice with no 133 (all kept).
+  `leaf.py`'s urllib download can time out where curl works: prefetch the leaves with curl. The `_djvu.xml` word
+  coordinates give exact crops.
 
 npnf209 (Hilary of Poitiers, John of Damascus; Watson/Pullan 1899) — scan `selectlib09oxfo` (prep's pick, 10/12), no extra
 OCR; leaf = printed page + 103 for most of On the Trinity (+104 in Books 9-10: check on the image; prep's page map and
