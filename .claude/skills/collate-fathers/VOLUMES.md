@@ -255,6 +255,9 @@ npnf206 (Jerome, Letters and Select Works; Fremantle 1893) — scan `selectlibra
   Book 1 n491-509, Book 3 n513-526). The OCRs `selectlibraryof06scha` and `niceneandpostnic06unknuoft` are another
   impression with revised wording (Book 3 §17): treat their disagreements as edition differences; our scan and
   `selectlibraryofn06scha` agree. The print can drop the period after a note's book abbreviation ("Deut xviii.").
+- To Pammachius Against John of Jerusalem collated 2026-12-09 (brief: standardization/collate/PAMMACHIUS_LEAD_BRIEF.md;
+  n466-n489, prep's range ran n387-n491: set it by hand). Ours had "I." for section 1. The default crops can't tell a
+  comma from a period: zoom the image before settling punctuation.
 
 anf07 (Lactantius, …, the Homily ascribed to Clement, Liturgies) — scan `antenicenefather071913robe`, extra OCR
 `antenicenefather0007unse_n6t3`, `antenicenefather07robeuoft`; leaf = printed page + 11 (prep's page map reads 3 low);
