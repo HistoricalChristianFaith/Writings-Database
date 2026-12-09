@@ -55,6 +55,10 @@ standardization/collate/CONFESSIONS_5_9_LEAD_BRIEF.md); Books 1-4 and 10 are CCE
 Book's ThML range starts with the previous Book's last note (a false "no marker"). ThML notes reported identical in
 plain text still share errors with ours ("l Cor.", "Logos" for the print's Latin, lost italics): proof them all. A
 word-and-punctuation diff of the build against both OCRs finds the errors ours and CCEL share (heart/heat, wiliest).
+The Letters (one file, 2026-12-09) were not collated but rebuilt whole from ThML (fathers2 had Letters 96-269 as raw
+OCR without notes); ThML's Letters text has its own OCR slips (51: Tortures/Tartarus, punting/panting, thou shall/shalt):
+vote against the scan's page OCR + `aselectlibraryof01unknuoft`, and treat archive.org's `TheConfessionsAndLettersOfAugustin…`
+(a different printing) and the fathers2 OCR as one witness: they share misreads.
 
 npnf105 (Augustine, Anti-Pelagian) — scan id is MISLABELED `psychologybriefe05jameuoft` (really NPNF1 v5, 1887);
 printed page = leaf − 77. Imports ended with the NEXT work's Retractations extract (fixed in 9e28284a). Check for
