@@ -76,6 +76,17 @@ happened where the print sets one note number at several marks.
   (booty/body, ties/lies, hear/bear, a lost "enjoined") surfaced only in a word diff of the build against the leaf
   OCR, filtered to in-vocabulary one-word replacements and short insertions (column interleaving makes the rest noise).
 
+npnf107 (Augustine, Tractates on John, Homilies on 1 John, Soliloquies) — prep picks `aselectlibraryn07augugoog`
+(Google; cut margins); page images are far better in the Toronto copy `aselectlibrary07unknuoft`, leaf = printed page + 11
+(`archive.org/download/aselectlibrary07unknuoft/page/nNNN_w2000.jpg`). Pages are two-column.
+- Ten Homilies on 1 John (10 files, collated 2026-12-09 by 3 leads, brief standardization/collate/TEN_HOMILIES_1JOHN_LEAD_BRIEF.md):
+  leaf ranges set per homily by hand. Augustine's Prologue (pp. 459-460) was in no file: restored into Homily 1. analyze
+  reported false drift (Homily 6: 48 markers) when its context matcher failed on a run of markers: compare the text before
+  each marker with ThML before fixing anything. Ours lost the print's body italics (Latin words, i.e.), which the token diff
+  can't see: list ThML's body `<i>` and restore by hand. ThML writes "J.H.M."/"R.V." unspaced; the print mostly spaces them.
+  The print drops closing quotes and sets "." for "," before lower-case words; shared ours/CCEL slips were mostly punctuation
+  and shall/shalt, found by the reviewers' page reads, not the OCR diff.
+
 npnf114 (Chrysostom, Homilies on St. John and Hebrews, 1890) — scan `selectlibraryofn14auguuoft`, leaf = printed page
 + 20; its right page edge cuts line-final words, which fathers2 also lost ("know that [I] am"). A second, independent
 OCR of the print is `aselectlibraryof14unknuoft` (or `homiliesongospel0014john`): the djvu texts prep caches for this
