@@ -48,6 +48,14 @@ standardization/collate/ORIGEN_PRINCIPIIS_LEAD_BRIEF.md); Book 4 is CCEL's resto
 
 anf05 (Novatian etc.) — scans `antenicenefather05robeuoft` (+ `antenicenefather05robe`); leaf = printed page + 11.
 
+npnf101 (Augustine, Confessions; Pilkington 1886) — scan `selectlibraryofn01auguuoft`, leaf = printed page + 13 (its
+OCR page labels read one low), extra OCR `aselectlibraryof01unknuoft` (double-spaced). prep needs the `detect_vol`
+wrapper (General). Books 11-13 collated 2026-12-03, Books 5-9 2026-12-09 (five leads, brief
+standardization/collate/CONFESSIONS_5_9_LEAD_BRIEF.md); Books 1-4 and 10 are CCEL restorations, not fathers2. Each
+Book's ThML range starts with the previous Book's last note (a false "no marker"). ThML notes reported identical in
+plain text still share errors with ours ("l Cor.", "Logos" for the print's Latin, lost italics): proof them all. A
+word-and-punctuation diff of the build against both OCRs finds the errors ours and CCEL share (heart/heat, wiliest).
+
 npnf105 (Augustine, Anti-Pelagian) — scan id is MISLABELED `psychologybriefe05jameuoft` (really NPNF1 v5, 1887);
 printed page = leaf − 77. Imports ended with the NEXT work's Retractations extract (fixed in 9e28284a). Check for
 this in other NPNF1 volumes.
