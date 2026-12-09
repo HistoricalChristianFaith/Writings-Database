@@ -296,6 +296,8 @@ Book, each adjudicating its own packet; brief: standardization/collate/AMBROSE_F
   "[cxxviii.]", "Luke iv. 16", "Isa. xlii. 12 ff." (= xlviii), "2 Cor. ii. 14" (= 1 Cor.), "Prov. viii. 12" (= 22).
 - Concerning the Mysteries (n348-n356, 9 chapters) collated 2026-12-03 without packet agents: only 11 hunks, but CCEL shares the
   lost colon in section 36 and the print's misprints (48 numbered 49, notes Ps. lxxxviii. 25 = lxxviii., 1 Cor. v. 18 = 2 Cor. iv.).
+- Sermon against Auxentius (n461-n467) collated 2026-12-08 without packet agents: 34 hunks, no drift. The print sets
+  §36 as "37." (37 then printed twice; corrected) and "thay" for "they"; ours and CCEL share "yon".
 - On the Decease of His Brother Satyrus Books 1-2 (n192-n204, n205-n230) collated 2026-12-07 by two leads (brief
   standardization/collate/AMBROSE_SATYRUS_LEAD_BRIEF.md). The print sets §§108 and 124 of Book 2 twice (kept) and two marks side by side
   ("²³", p. 192), which analyze reports as drift. Ours and CCEL drop a doubled "that that" (seven times): the word diff
