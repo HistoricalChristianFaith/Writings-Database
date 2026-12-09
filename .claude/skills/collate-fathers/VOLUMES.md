@@ -103,6 +103,11 @@ n252-n504 by stray phrase hits and was set by hand (n440-n487).
 - Newman's long notes were truncated at their first Greek word; ThML has them whole but with broken entities
   (`υἱ&amp; 231·ν`): read the Greek off the image. analyze mis-mapped repeated words ("save the Son", Discourse 2).
 - Defence of His Flight (n348-n358, leaf = printed page + 93; prep's range was blown to n396) collated 2026-12-03.
+- On the Incarnation of the Word (n129-n160; the leaf images read one page off config's page numbers) collated
+  2026-12-09, after converting the raw 2004 Word page (MsoNormal, `_ednN` endnote anchors with the number's digits split
+  across `<sup>1<a>0</a></sup>`) to a fragment. Its NPNF sub-section numbers run on inside paragraphs: the Word page's
+  breaks at them were false (43 joined by one regex hand fix, three shared with CCEL, so not in `para_extra`). §§4 and 5
+  share one heading. The 558 case-only hunks of the Title-Case summaries were dropped from the packet.
 
 npnf205 (Gregory of Nyssa; Moore & Wilson 1893) — scan `niceneandpostnic05unknuoft`, leaf = printed page + 15
 (`leaf.py --find` labels and the scan's page map read one low); extra OCR `selectlibraryofn05scha` (1917 reprint).
