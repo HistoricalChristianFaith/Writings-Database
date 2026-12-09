@@ -264,6 +264,11 @@ anf07 (Lactantius, …, the Homily ascribed to Clement, Liturgies) — scan `ant
 prep's leaf range ran ~140 leaves wide: set it from the work's first and last words. Pseudo-Clement's Second Epistle
 (n528-n534) collated 2026-12-08 (one adjudicator, one reviewer); the print sets one note number twice on p. 517
 (kept as two notes, as ThML has it).
+- Divine Institutes Book 4 (n112-n145, pp. 101-134) collated 2026-12-09 (one lead, brief
+  standardization/collate/LACTANTIUS_INSTITUTES4_LEAD_BRIEF.md; `leaf.py --find` labels read 11 low). anf07's ThML
+  notes carry no italics (the print italicizes titles and terms in the notes). The extra OCRs are double-spaced and
+  `ocrvote.py`'s 55% slice drops the work: slice by anchor words instead (the WD's `ocrvote_lc.py`, `notevote_lc.py`).
+  Errors shared by ours and CCEL were mostly commas and shall/shalt.
 
 anf08 (Twelve Patriarchs, Excerpts and Epistles, Clementina, Apocrypha, …) — scan `antenicenefather08robeuoft`, leaf = printed
 page + 13 (prep's `page_numbers` read one low); no extra OCR. prep's leaf range ran two leaves wide each side: set it from the
