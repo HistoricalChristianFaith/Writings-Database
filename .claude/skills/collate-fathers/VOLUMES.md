@@ -22,6 +22,10 @@ General (all fathers2 imports)
 - ThML can hold EMPTY `<note>`s beside the real ones (anf07): analyze pairs our markers with them, reporting the real
   notes as marker_missing and "drift". Remap `notes.refmap` in analysis.json to the real notes and empty `missing_markers`
   before building; the empty notes then drop out.
+- Don't pre-decide notes as "thml" because ours equals ThML letter for letter (Greek transliterated): ThML's unspaced
+  "i.e."/"G.B.S.", "…" for ". . .", lost words and Greek slips pass that test; in npnf111 the leads overrode ~1 in 4.
+- A note mark with a space before a CLOSING quote (`"Discoursed,<sup>…</sup> " it says`) is a fathers2/build
+  artifact: the print sets the mark against the quote. Find it by quote parity before `</sup> "`.
 - Hunks you settle yourself (headings) can be cut from pK.json for the adjudicator, but put their decisions in dK.json and
   restore the full pK.json before `merge.py --review-prep`: it checks coverage against it and reads every packets/p*.json.
 - prep refuses a file whose first version's header lacks `fathers2/<VOL>/` (the 2024 "augustine part 1" import of
@@ -90,6 +94,14 @@ npnf107 (Augustine, Tractates on John, Homilies on 1 John, Soliloquies) — prep
   can't see: list ThML's body `<i>` and restore by hand. ThML writes "J.H.M."/"R.V." unspaced; the print mostly spaces them.
   The print drops closing quotes and sets "." for "," before lower-case words; shared ours/CCEL slips were mostly punctuation
   and shall/shalt, found by the reviewers' page reads, not the OCR diff.
+
+npnf111 (Chrysostom, Homilies on Acts and Romans) — scan `selectlibraryofn11auguuoft`; prep's `page_numbers` are wrong
+(leaf 103 = p. 80): locate text with `leaf.py --find`. Printed pp. 28-29 are missing from that scan: read them on the 1980
+reprint `saintchrysostomh0011sain` (leaf = page + 19), which with `aselectlibrary11unknuoft` is the extra OCR.
+- Homilies on Acts 1-55 (collated 2026-12-09 by 7 leads, brief standardization/collate/CHRYS_ACTS_LEAD_BRIEF.md): leaf ranges
+  set per homily from first/last words. CCEL's txt transliterates the Greek, so ~100 body spots of fathers2 ASCII Greek
+  ("(epithdeiouj proj arethn)") made no hunk: grep for them after the build; ThML has the Unicode. Lemma lines normalised to
+  "ACTS V. 17, 18.—"…"". Shared ours/CCEL losses: a whole printed line and a clause in Homily 18.
 
 npnf114 (Chrysostom, Homilies on St. John and Hebrews, 1890) — scan `selectlibraryofn14auguuoft`, leaf = printed page
 + 20; its right page edge cuts line-final words, which fathers2 also lost ("know that [I] am"). A second, independent
