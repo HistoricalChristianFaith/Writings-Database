@@ -86,6 +86,9 @@ leaf = printed page + 93 or + 94 (it drifts: Discourse 1 opens on n399 = p. 305;
 apart); extra OCR `selectlibraryofn0004henr`. Four Discourses Against the Arians 1-4 collated 2026-12-03 by four
 leads (brief: standardization/collate/ATHAN_ARIANS_LEAD_BRIEF.md); prep's leaf range for Discourse 2 was blown to
 n252-n504 by stray phrase hits and was set by hand (n440-n487).
+- De Decretis collated 2026-12-08 (one lead, brief standardization/collate/DE_DECRETIS_LEAD_BRIEF.md): prep's range
+  was blown to n241-n406 by a contents hit; the work is n243-n265. A section can run into the next chapter's
+  italic summary (§28 `</i>28. This`): analyze lists it as a run-in.
 - ~2,200 of the ~2,600 body hunks were backtick-only (General; ids in WD/backtick_hunks.json).
 - A space stands between every note marker and the punctuation after it (`</sup> ,'`), where the print has none:
   one regex hand fix per file.
