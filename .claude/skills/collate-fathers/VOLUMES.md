@@ -19,6 +19,11 @@ General (all fathers2 imports)
   note mark moved to its end); reviewers catch some near their sampled items. After building, word-diff the text
   against BOTH djvu OCRs of the print: a reading the two agree on against ours is a shared error to check on the image.
 - After the build, check `unicodedata.is_normalized('NFC', …)`: notes rebuilt from ThML can carry oxia Greek.
+- ThML can hold EMPTY `<note>`s beside the real ones (anf07): analyze pairs our markers with them, reporting the real
+  notes as marker_missing and "drift". Remap `notes.refmap` in analysis.json to the real notes and empty `missing_markers`
+  before building; the empty notes then drop out.
+- Hunks you settle yourself (headings) can be cut from pK.json for the adjudicator, but put their decisions in dK.json and
+  restore the full pK.json before `merge.py --review-prep`: it checks coverage against it and reads every packets/p*.json.
 - prep refuses a file whose first version's header lacks `fathers2/<VOL>/` (the 2024 "augustine part 1" import of
   NPNF1-1, though its links show `npnf1-01-NN.htm`): call `prep.main()` from a scratch script with `detect_vol`
   patched, with `--vol` and `--scan`, and set the leaf ranges by hand.
@@ -222,6 +227,12 @@ npnf206 (Jerome, Letters and Select Works; Fremantle 1893) — scan `selectlibra
   Book 1 n491-509, Book 3 n513-526). The OCRs `selectlibraryof06scha` and `niceneandpostnic06unknuoft` are another
   impression with revised wording (Book 3 §17): treat their disagreements as edition differences; our scan and
   `selectlibraryofn06scha` agree. The print can drop the period after a note's book abbreviation ("Deut xviii.").
+
+anf07 (Lactantius, …, the Homily ascribed to Clement, Liturgies) — scan `antenicenefather071913robe`, extra OCR
+`antenicenefather0007unse_n6t3`, `antenicenefather07robeuoft`; leaf = printed page + 11 (prep's page map reads 3 low);
+prep's leaf range ran ~140 leaves wide: set it from the work's first and last words. Pseudo-Clement's Second Epistle
+(n528-n534) collated 2026-12-08 (one adjudicator, one reviewer); the print sets one note number twice on p. 517
+(kept as two notes, as ThML has it).
 
 anf08 (Twelve Patriarchs, Excerpts and Epistles, Clementina, Apocrypha, …) — scan `antenicenefather08robeuoft`, leaf = printed
 page + 13 (prep's `page_numbers` read one low); no extra OCR. prep's leaf range ran two leaves wide each side: set it from the
