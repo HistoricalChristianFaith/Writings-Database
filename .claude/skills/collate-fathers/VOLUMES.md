@@ -28,6 +28,9 @@ General (all fathers2 imports)
   artifact: the print sets the mark against the quote. Find it by quote parity before `</sup> "`.
 - Hunks you settle yourself (headings) can be cut from pK.json for the adjudicator, but put their decisions in dK.json and
   restore the full pK.json before `merge.py --review-prep`: it checks coverage against it and reads every packets/p*.json.
+- A title line the fathers2 file lost, set after an editor's Preface in the print (with its own note), can't take its note
+  as a marker on the `<h1>`: build numbers notes in ThML (print) order, so the marker order breaks. Restore the line
+  as a custom body decision on CCEL's inserted-title hunk (leading `¶`) and point `markers` at it.
 - prep refuses a file whose first version's header lacks `fathers2/<VOL>/` (the 2024 "augustine part 1" import of
   NPNF1-1, though its links show `npnf1-01-NN.htm`): call `prep.main()` from a scratch script with `detect_vol`
   patched, with `--vol` and `--scan`, and set the leaf ranges by hand.
@@ -108,6 +111,14 @@ reprint `saintchrysostomh0011sain` (leaf = page + 19), which with `aselectlibrar
   set per homily from first/last words. CCEL's txt transliterates the Greek, so ~100 body spots of fathers2 ASCII Greek
   ("(epithdeiouj proj arethn)") made no hunk: grep for them after the build; ThML has the Unicode. Lemma lines normalised to
   "ACTS V. 17, 18.—"…"". Shared ours/CCEL losses: a whole printed line and a clause in Homily 18.
+
+npnf113 (Chrysostom, Galatians, Ephesians, Philippians, Colossians, Thessalonians, Timothy, Titus, Philemon) — scan
+`bwb_T3-CBR-004_13` (1905 reprint; prep found it), leaf = printed page + 19 (`leaf.py --find` labels read one low); extra
+OCRs `aselectlibrary13unknuoft`, `selectlibraryofn13auguuoft` (double-spaced words: collapse before searching).
+- Commentary on Galatians (collated 2026-12-10, standard flow, 3 packets): the print sets references "(John xvii: 10.)"
+  with a colon (CCEL: "xvii."): ~90 pure colon hunks pre-decided "ours". Each chapter opens on a centred "VERSE 1–3."
+  line (fathers2: "Verse 1-3.-" run into the lemma). Most G. A. notes are spaced, but five are set "G.A.": fix per note,
+  not by regex. fathers2 dropped ~11 paragraph breaks after lemmas and the Preface's two notes; 109 markers drifted.
 
 npnf114 (Chrysostom, Homilies on St. John and Hebrews, 1890) — scan `selectlibraryofn14auguuoft`, leaf = printed page
 + 20; its right page edge cuts line-final words, which fathers2 also lost ("know that [I] am"). A second, independent
