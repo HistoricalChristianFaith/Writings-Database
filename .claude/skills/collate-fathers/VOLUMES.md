@@ -39,6 +39,12 @@ last chapter (removed before prep). Backtick-only and Title-Case-heading hunks (
 the packets first. The build's automatic dash hunks bring CCEL's SPACED dashes (` -- `): close them up. ThML Greek
 has oxia accents and a separate breathing mark before capitals (NFC + hand fixes).
 
+anf03 (Tertullian I-III) — scan `antenicenefather0003unse_h0u2` (1926 reprint; prep found it), extra OCRs
+`antenicenefather03robeuoft` (1885) and `antenicenefather03buff` (1887; same printing). Against Marcion's first
+printing, ANCL 7 (1868, `fivebooksofquint00tertuoft`, single column), is an independent setting of the same
+translation: it settles the ANF printer's own misprints (begins/beings, "be because", Book 3's chapter "XXV" for
+XXIV). prep's ThML note range takes in the neighbouring Book's first or last note: trim `th_lo`/`th_hi`.
+
 anf04 (Tertullian IV, Minucius Felix, Commodian, Origen) — scan `antenicenefather0004unse_k0t2`, leaf = printed page
 + 11 (prep's `page_numbers` and `leaf.py --find` labels read one low); extra OCR `antenicenefather0004reva_q8u8` only.
 Origen's De Principiis Preface and Books 1-3 collated 2026-12-08 by three leads (brief
