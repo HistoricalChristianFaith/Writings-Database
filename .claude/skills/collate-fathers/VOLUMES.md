@@ -342,6 +342,9 @@ Book 2 collated 2026-12-02 (one adjudicator, one reviewer). config.json's page e
   standardization/collate/CLEMENT_STROMATA_LEAD_BRIEF.md; Books 3, 4 and 8 not). `clement_strom_wit.py` is `clement_wit.py` with the 1867 printing's
   second volume (`writingsofclemen02clem`) for Books 2-8. The ANF editor's Elucidations follow each Book: drop their notes from `analysis.json` before
   building. Our Book 6 had lost a line that CCEL has.
+- Athenagoras, A Plea for the Christians (n142-n161) collated 2026-12-10. The 1867 ANCL II printing of the same translation
+  (`antenicenechrist0002unse_v8q7`, in the anf02 cache) is a third independent witness for Justin and Athenagoras: a word
+  vote of it and both anf02 OCRs against the built text found a word ours and CCEL dropped ("but that that which is not").
 
 npnf210 (Ambrose, Select Works and Letters; de Romestin 1896) — scan `selectlibraryofn10schauoft`, leaf = printed
 page + 31 (prep's page map and `leaf.py --find` labels read one too low); extra OCRs `selectlibraryof189010scha`,
