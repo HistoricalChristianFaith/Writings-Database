@@ -149,6 +149,9 @@ n252-n504 by stray phrase hits and was set by hand (n440-n487).
   across `<sup>1<a>0</a></sup>`) to a fragment. Its NPNF sub-section numbers run on inside paragraphs: the Word page's
   breaks at them were false (43 joined by one regex hand fix, three shared with CCEL, so not in `para_extra`). §§4 and 5
   share one heading. The 558 case-only hunks of the Title-Case summaries were dropped from the packet.
+- On the Opinion of Dionysius (n269-n280, leaf = printed page + 93; prep's range was blown to n119-n588) collated
+  2026-12-10. The reviewer's page pass found 22 errors shared with CCEL (a missing "into", doubled "so", "confusions",
+  eleven lost commas), more than the diff's own hunks of that kind: give every leaf a structure pass.
 
 npnf205 (Gregory of Nyssa; Moore & Wilson 1893) — scan `niceneandpostnic05unknuoft`, leaf = printed page + 15
 (`leaf.py --find` labels and the scan's page map read one low); extra OCR `selectlibraryofn05scha` (1917 reprint).
