@@ -128,6 +128,11 @@ volume (`selectlibraryofn14scha`, `nicenepostnicene0014chaf`, `cu31924090834221`
   leaf ranges set per homily from its first and last words, each end capped at the next homily's start (the doxology
   phrases repeat). The print omits some section numbers (no [1.] in Homily 2, no [2.] in 22, 72, 77, no [3.] in 13 and
   86, only [3.] in 35). fathers2 doubles LXX references ("(Jer. xiii. 23, Jer. xiii. 23 LXX.)").
+- Homilies on Hebrews 1-34 (collated 2026-12-10 by 7 leads, brief standardization/collate/CHRYS_HEB_LEAD_BRIEF.md):
+  the page images read leaf = page + 19 here, and leaf 510 (p. 491) has garbage OCR; the sharper scan
+  `homiliesongospel0014john` (leaf = page + 21) settles text cut at the binding or right edge. The series' Argument
+  (pp. 363-365) was in no fathers2 file: rebuilt from ThML as `Argument.html`; its last note falls in Homily 1's ThML
+  range. build.py turns `--` into an em dash only in body hunks: write custom note text with `—`.
 
 npnf203 (Theodoret, Jerome, Gennadius, Rufinus; Jackson's Theodoret 1892) — scan `selectlibraryofn03schauoft`, leaf =
 printed page + 19 (prep's page map reads one high); extra OCR `selectlibraryof03scha` (the other cached djvu texts are
