@@ -375,6 +375,11 @@ Book, each adjudicating its own packet; brief: standardization/collate/AMBROSE_F
   keep `<i>`), skips Book 1 §§190-199 and prints "200." twice, prints Book 3 §§101 and 134 twice with no 133 (all kept).
   `leaf.py`'s urllib download can time out where curl works: prefetch the leaves with curl. The `_djvu.xml` word
   coordinates give exact crops.
+- Concerning Virgins Books 1-3 (n394-n404, n405-n411, n412-n418) collated 2026-12-10 by three leads (brief
+  standardization/collate/AMBROSE_VIRGINS_LEAD_BRIEF.md); prep blew Book 3's leaf range wide (set n410-n420). The print
+  heads Book 1's Chapter X "IX." and opens it with an unnumbered roman paragraph (kept unnumbered); Book 3 skips §36
+  and prints the note "S. Mark vi. 27" with no marker (ThML's position used). `leaf.py` scales crops to 1600 px: crop
+  the cached full-size JPEG to tell a comma from a period.
 
 npnf209 (Hilary of Poitiers, John of Damascus; Watson/Pullan 1899) — scan `selectlib09oxfo` (prep's pick, 10/12), no extra
 OCR; leaf = printed page + 103 for most of On the Trinity (+104 in Books 9-10: check on the image; prep's page map and
