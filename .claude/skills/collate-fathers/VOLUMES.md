@@ -28,6 +28,13 @@ General (all fathers2 imports)
   artifact: the print sets the mark against the quote. Find it by quote parity before `</sup> "`.
 - Hunks you settle yourself (headings) can be cut from pK.json for the adjudicator, but put their decisions in dK.json and
   restore the full pK.json before `merge.py --review-prep`: it checks coverage against it and reads every packets/p*.json.
+- Leads launching their own adjudicators/reviewers hit the concurrent-subagent limit and adjudicate or review themselves:
+  list the files no fresh reviewer read and run one fresh-review pass over them after the leads (read the BUILT file
+  against every page): in npnf110 it found ~50 shared ours/CCEL errors in 26 such homilies (lost paragraph breaks,
+  italics, commas, "chief" for "thief", page-break splits "per petrated" that CCEL's split hunks carry in).
+- analyze's end anchors (body and ThML) can land on another homily's identical doxology, or before the start: "could not
+  anchor", or a ThML note range spanning neighbours. Require the end anchor after the start (a wrapper patching
+  `common.locate`; standardization/collate/_chrys_matt/run_patched.py) and run validate through it too.
 - A title line the fathers2 file lost, set after an editor's Preface in the print (with its own note), can't take its note
   as a marker on the `<h1>`: build numbers notes in ThML (print) order, so the marker order breaks. Restore the line
   as a custom body decision on CCEL's inserted-title hunk (leading `¶`) and point `markers` at it.
@@ -103,6 +110,19 @@ npnf107 (Augustine, Tractates on John, Homilies on 1 John, Soliloquies) — prep
   can't see: list ThML's body `<i>` and restore by hand. ThML writes "J.H.M."/"R.V." unspaced; the print mostly spaces them.
   The print drops closing quotes and sets "." for "," before lower-case words; shared ours/CCEL slips were mostly punctuation
   and shall/shalt, found by the reviewers' page reads, not the OCR diff.
+
+npnf110 (Chrysostom, Homilies on St. Matthew; Prevost rev. Riddle, 1888) — scan `aselectlibrary10unknuoft`, leaf =
+printed page + 25 (prep's page_numbers read one low); second OCR `selectlibraryofn10auguuoft` (the other djvu texts prep
+caches are other volumes; `saintchrysostomh0010sain` is lending-only). prep's leaf ranges were the whole volume: set per
+homily from each first sentence's leaf, ending at the next homily's first leaf.
+- Homilies 1-90 (collated 2026-12-10 by 10 leads + a fresh-review pass, brief standardization/collate/CHRYS_MATT_LEAD_BRIEF.md):
+  ThML's Greek for this volume has LOST EVERY ACCENTED LETTER ("ὁ το δικαου λγο"): never decide a Greek note "thml";
+  read it off the page. CCEL (txt and ThML) lost whole passages and the notes on them in ~25 homilies (ends of 52, 57,
+  78; openings of 53, 58, 79; mid-homily pages): the diff then aligns our text with unrelated CCEL text (52: 136 hunks)
+  and ThML fuses or drops notes; keep ours, proof it on the page, and give the WD a private ThML/txt copy with the lost
+  notes typed from the print (config.json points to it). fathers2 truncated 11 and 12 and lost a column of 86; its
+  `<h2>Matthew Chapter N, Verse N</h2>` TOC lines (several wrong) became the print's "MATT. I. 17.—" lemma line.
+  The 1851 LF text of the same translation (archive.org `34ALibraryOfFathersOfTheHolyCatholicV34`) settles print typos.
 
 npnf111 (Chrysostom, Homilies on Acts and Romans) — scan `selectlibraryofn11auguuoft`; prep's `page_numbers` are wrong
 (leaf 103 = p. 80): locate text with `leaf.py --find`. Printed pp. 28-29 are missing from that scan: read them on the 1980
