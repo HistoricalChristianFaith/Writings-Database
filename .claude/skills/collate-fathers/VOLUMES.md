@@ -171,6 +171,11 @@ to n178-570: set by hand (n180-201, 201-235, 235-264). Read Greek accents on `_w
 - fathers2 dropped the work's Prologue (pp. 160-161) from Dialogue 1; speaker labels `<i>Orth.</i>-` (sometimes no
   period) made `<i>Orth.</i>—` by regex hand fix. fathers2 notes expand verse lists ("Rom. v. 15, Rom. v. 16") where the
   print has "Rom. v. 15, 16." and "I. Cor." (ThML "1 Cor."); the print sets œconomy, Irenæus, ". . .".
+- Letters (n269-n367) collated 2026-12-22: five adjudicators, five fresh page-by-page reviewers. Mechanical note pairs
+  (final period, "I. Cor."/"1 Cor.", expanded verse lists) and pure æ/œ or backtick hunks were settled by script in a
+  packet of their own (half of all items), its sample divided among the reviewers. The print often separates verses by
+  full stops ("ix. 20. 21."). Both scans' OCR drops ligatures (they read "prefects" for "præfects"): never settle æ/œ by
+  an OCR vote. Checking every Scripture note against the KJV wording found twelve misprinted references.
 
 npnf204 (Athanasius, Select Works and Letters; Newman/Robertson 1892) — scan `niceneandpostnic04unknuoft` (1891),
 leaf = printed page + 93 or + 94 (it drifts: Discourse 1 opens on n399 = p. 305; `--text` and the image can be one
