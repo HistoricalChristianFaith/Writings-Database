@@ -139,6 +139,9 @@ OCRs `aselectlibrary13unknuoft`, `selectlibraryofn13auguuoft` (double-spaced wor
   with a colon (CCEL: "xvii."): ~90 pure colon hunks pre-decided "ours". Each chapter opens on a centred "VERSE 1–3."
   line (fathers2: "Verse 1-3.-" run into the lemma). Most G. A. notes are spaced, but five are set "G.A.": fix per note,
   not by regex. fathers2 dropped ~11 paragraph breaks after lemmas and the Preface's two notes; 109 markers drifted.
+- Homilies on 2 Thessalonians (5 files, collated 2026-12-22; prep's leaf ranges useless, set from ThML's `<pb>`: n396-n417):
+  fathers2 lost every note and 11 printed lines; two more (Homily 4) are missing from CCEL too, so read every column on
+  the image. The files close `</article>` before the end, so the build doubles it: one hand fix per file.
 - Homilies on Ephesians 1-24 (collated 2026-12-22, one packet per homily, 6 adjudicators, 6 fresh page readers): fathers2
   had lost every footnote, and Homilies 7 and 8 whole lines (182 words in one place). The colon references run to about
   Homily 9, then "iv. 5" with or without a stop before the bracket (vote the OCRs). build.py puts a restored mark
