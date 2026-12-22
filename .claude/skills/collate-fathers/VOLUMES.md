@@ -139,6 +139,12 @@ OCRs `aselectlibrary13unknuoft`, `selectlibraryofn13auguuoft` (double-spaced wor
   with a colon (CCEL: "xvii."): ~90 pure colon hunks pre-decided "ours". Each chapter opens on a centred "VERSE 1–3."
   line (fathers2: "Verse 1-3.-" run into the lemma). Most G. A. notes are spaced, but five are set "G.A.": fix per note,
   not by regex. fathers2 dropped ~11 paragraph breaks after lemmas and the Preface's two notes; 109 markers drifted.
+- Homilies on Ephesians 1-24 (collated 2026-12-22, one packet per homily, 6 adjudicators, 6 fresh page readers): fathers2
+  had lost every footnote, and Homilies 7 and 8 whole lines (182 words in one place). The colon references run to about
+  Homily 9, then "iv. 5" with or without a stop before the bracket (vote the OCRs). build.py puts a restored mark
+  after closing punctuation and BEFORE a Greek word: compare each mark with its `thml_ctx` by script. Errors shared with
+  CCEL came out of a trigram sweep against four OCRs of the print (a word or comma that all agree on, page breaks
+  apart). The cached `selectlibraryofn13schaff` and `nicenefathers13unknuoft` are real extra OCRs of this volume.
 
 npnf114 (Chrysostom, Homilies on St. John and Hebrews, 1890) — scan `selectlibraryofn14auguuoft`, leaf = printed page
 + 20; its right page edge cuts line-final words, which fathers2 also lost ("know that [I] am"). A second, independent
