@@ -286,7 +286,8 @@ No extra OCRs (the other archive.org copies 403/401). Orations 4 and 5 and the I
 npnf102 (Augustine, City of God and Christian Doctrine; Dods 1887) — scan `bwb_T3-CBR-001_2` (page image leaf =
 printed page + 19, OCR text leaf + 20); extra OCRs `aselectlibrary02unknuoft`, `aselectlibraryof02unknuoft`,
 `selectlibraryofn02auguuoft`. City of God Books 11-22 collated 2026-12-03 by five leads (brief
-standardization/collate/CITY_OF_GOD_LEAD_BRIEF.md); Books 1-10 not yet.
+standardization/collate/CITY_OF_GOD_LEAD_BRIEF.md); Books 1-10 on 2026-12-28 by script, without adjudicators: every CCEL
+hunk and every Gutenberg difference voted on by the four OCRs, then one fresh reviewer (~240k tokens), who found ~45 more.
 - Project Gutenberg's transcription of Dods's 1871 edition (45304, 45305; archive.org mirrors `thecityofgodvolu45304gut`)
   differs from the print in ~40 words a Book: word-diffing ours against it, each difference voted on by the OCRs, finds
   the errors CCEL shares. It misses headings, italics, capitals, quotation marks and dashes: compare those separately.
