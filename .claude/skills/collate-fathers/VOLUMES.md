@@ -341,6 +341,9 @@ prep's leaf range ran ~140 leaves wide: set it from the work's first and last wo
   notes carry no italics (the print italicizes titles and terms in the notes). The extra OCRs are double-spaced and
   `ocrvote.py`'s 55% slice drops the work: slice by anchor words instead (the WD's `ocrvote_lc.py`, `notevote_lc.py`).
   Errors shared by ours and CCEL were mostly commas and shall/shalt.
+- Apostolic Constitutions Books 1-8 and Canons (n402-n516) collated 2026-12-28 by script, without adjudicators: a word and punctuation vote of four
+  ANF OCRs and three of ANCL 17 (1870, single column: `antenicenechrist0000unse_e3i9`, `AnteNiceneChristianLibraryV17`), which settles the ANF printer's
+  own misprints and found ~130 errors CCEL shares; two readers then found ~70 more, half of them in the notes, which the vote doesn't cover.
 
 anf08 (Twelve Patriarchs, Excerpts and Epistles, Clementina, Apocrypha, …) — scan `antenicenefather08robeuoft`, leaf = printed
 page + 13 (prep's `page_numbers` read one low); no extra OCR. prep's leaf range ran two leaves wide each side: set it from the
