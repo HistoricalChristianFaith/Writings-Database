@@ -471,6 +471,8 @@ Epistles, 14 Book files, collated 2026-12-08 by 8 leads (brief standardization/c
   Register (Part II pagination) has leaf = printed page + 269 (the page map and `--find` labels read one low).
   npnf213: scan `selectlibraryofn13schaff` (page map and `_djvu.xml` 500), extras `selectlibraryofn13scha`,
   `cu31924092898653`; leaf = printed page + 15. prep's leaf ranges were blown for most Books: set by hand.
+  npnf213: `selectlibraryofn0013phil` is a later, CORRECTED impression: a reading it alone has may be right against four
+  scans and CCEL (Ephrem: "seek out only" for "not only"), so list its lone readings and look at the page image.
 - The import had stopped mid-sentence in Books 5-8 (all later letters lost) and lacked Book 12: rebuilt from ThML
   before prep. ThML-restored text carries CCEL's slips: lower-cased "Lord" for the Emperor, show/shew, lost commas.
 - fathers2 headings came as "Epistle XVI to …", "Epistle XXVI, to …", a misread "XIL", a salutation set as an
