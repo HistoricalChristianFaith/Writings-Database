@@ -132,6 +132,14 @@ reprint `saintchrysostomh0011sain` (leaf = page + 19), which with `aselectlibrar
   ("(epithdeiouj proj arethn)") made no hunk: grep for them after the build; ThML has the Unicode. Lemma lines normalised to
   "ACTS V. 17, 18.—"…"". Shared ours/CCEL losses: a whole printed line and a clause in Homily 18.
 
+npnf112 (Chrysostom, 1 and 2 Corinthians; Oxford LF rev. T. W. Chambers) — scan `bwb_T3-CBR-003_12`, leaf = printed page + 19; extra OCRs
+`selectlibraryofn12auguuoft` (the best; a later printing with some errors corrected, double-spaced) and `homiliesonepistl0012john`.
+- Homilies on 1 Corinthians 1-44 and the Argument (pp. 1-2, in no fathers2 file) (2026-12-30): the fathers2 text was so poor (all notes lost, references
+  written out, ~40 lost runs) that the base was CCEL's ThML with a word and punctuation vote of the three OCRs (`_chrys_1cor/conv.py`, `vote.py`, `apply.py`), not
+  build.py. ThML shares many fathers2 losses, among them two whole paragraphs of Homily 32: list insertions of ANY length (`lost.py`), never only short ones.
+  The 1839 LF edition (`homiliesofsjohnc04john` Homilies 1-24, `…c05john` 25-44) confirms the reset's misprints: diff against it (`lf.py`). References stand BEFORE
+  their quotation. The image tool stops after ~100 crops in one agent: give each reader at most ~12 leaves.
+
 npnf113 (Chrysostom, Galatians, Ephesians, Philippians, Colossians, Thessalonians, Timothy, Titus, Philemon) — scan
 `bwb_T3-CBR-004_13` (1905 reprint; prep found it), leaf = printed page + 19 (`leaf.py --find` labels read one low); extra
 OCRs `aselectlibrary13unknuoft`, `selectlibraryofn13auguuoft` (double-spaced words: collapse before searching).
