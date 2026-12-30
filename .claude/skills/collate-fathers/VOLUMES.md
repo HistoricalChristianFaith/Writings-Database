@@ -167,7 +167,7 @@ OCRs `aselectlibrary13unknuoft`, `selectlibraryofn13auguuoft` (double-spaced wor
   CCEL) shows only on the page image; the Greek settles it.
 - Homilies on 2 Timothy 1-10 (collated 2026-12-30, n494-n537): no adjudicators needed. All 128 body hunks were settled by
   the five-OCR vote and a look at the OCRs, the 130 notes taken from ThML, and the built files read whole against the page
-  by five readers (two homilies each, ~0.88 M tokens): about 40 more fixes, a third of them errors CCEL shares ("Despise
+  by five readers (two homilies each, ~0.88 M tokens): 51 more fixes, those in the body all errors CCEL shares ("Despise
   each" for earth, "would he better", the lost "I" of "I deeply lament"). ThML's "E.V.", "ms.", "Philip." are "E. V.", "MS.",
   "Phil." in the print. The print has eleven misprinted references or words: see the commit.
 
