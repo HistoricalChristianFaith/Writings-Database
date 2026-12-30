@@ -59,7 +59,7 @@ Alternative sources: [tertullian.org](https://www.tertullian.org/fathers2/NPNF2-
 <li><a href='letter_048.md'>Letter 48. To Pammachius.</a></li>
 <li><a href='letter_049.md'>Letter 49. To Pammachius.</a></li>
 <li><a href='letter_050.md'>Letter 50. To Domnio.</a></li>
-<li><a href='letter_051.md'>Letter 51. From Epihanius, Bishop of Salamis, in Cyprus, to John, Bishop of Jerusalem.</a></li>
+<li><a href='letter_051.md'>Letter 51. From Epiphanius, Bishop of Salamis, in Cyprus, to John, Bishop of Jerusalem.</a></li>
 <li><a href='letter_052.md'>Letter 52. To Nepotian.</a></li>
 <li><a href='letter_053.md'>Letter 53. To Paulinus.</a></li>
 <li><a href='letter_054.md'>Letter 54. To Furia.</a></li>
@@ -95,7 +95,7 @@ Alternative sources: [tertullian.org](https://www.tertullian.org/fathers2/NPNF2-
 <li><a href='letter_084.md'>Letter 84. To Pammachius and Oceanus.</a></li>
 <li><a href='letter_085.md'>Letter 85. To Paulinus.</a></li>
 <li><a href='letter_086.md'>Letter 86. To Theophilus.</a></li>
-<li><a href='letter_087.md'>Letter 87. From the Ophilus to Jerome.</a></li>
+<li><a href='letter_087.md'>Letter 87. From Theophilus to Jerome.</a></li>
 <li><a href='letter_088.md'>Letter 88. To Theophilus.</a></li>
 <li><a href='letter_089.md'>Letter 89. From Theophilus to Jerome.</a></li>
 <li><a href='letter_090.md'>Letter 90. From Theophilus to Epiphanius.</a></li>
