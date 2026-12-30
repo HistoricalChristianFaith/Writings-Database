@@ -169,6 +169,11 @@ OCRs `aselectlibrary13unknuoft`, `selectlibraryofn13auguuoft` (double-spaced wor
   built from ThML: same flow as 2 Timothy, no adjudicators, eight page readers (~1.4 M tokens). All 169 notes were lost, no
   whole lines. ThML sets the notes' "J.A.B." closed; the print spaces it. CCEL shared "from our love" (your) and "how to be
   abused" (abased). The Greek (tlg2062.tlg160) settles "humanity" and "amiss", misprints for humility and remiss.
+- Homilies on 1 Thessalonians 1-11 (no Argument; collated 2026-12-30, n342-n394): the 2 Timothy flow, one page reader per homily
+  (~20 crops each, rendered beforehand; 1-2 minutes, ~1.2 M tokens in all): 62 more fixes, most of them the notes' "MS.", "N. T.",
+  "E. V.", which ThML sets as "ms.", "N.T.", "E.V."; and seven lost paragraph breaks, three of them at a "Ver. N." or "Chap." label run
+  into the paragraph before. All 136 notes were lost, no whole lines. The Greek (tlg2062.tlg162) settles "Wherefore!" (διὰ τί;) and
+  shows that the two "Turn unto Me" (Isa. xlv. 22, xliv. 22; Homily 6) stand rightly.
 - Homilies on 2 Timothy 1-10 (collated 2026-12-30, n494-n537): no adjudicators needed. All 128 body hunks were settled by
   the five-OCR vote and a look at the OCRs, the 130 notes taken from ThML, and the built files read whole against the page
   by five readers (two homilies each, ~0.88 M tokens): 51 more fixes, those in the body all errors CCEL shares ("Despise
