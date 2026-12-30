@@ -165,6 +165,10 @@ OCRs `aselectlibrary13unknuoft`, `selectlibraryofn13auguuoft` (double-spaced wor
   notes lost, no whole lines. Same reference style as 1 Timothy; most hunks settled by the five-OCR vote. The print itself sets some
   references one quotation too late (Homilies 3, 6, 7, 9): kept. A letter that lost its top ("how" read "now" by every OCR and
   CCEL) shows only on the page image; the Greek settles it.
+- Homilies on Philippians 1-15 (collated 2026-12-30, n200-n274) and the Introductory Discourse, lacking from fathers2 and
+  built from ThML: same flow as 2 Timothy, no adjudicators, eight page readers (~1.4 M tokens). All 169 notes were lost, no
+  whole lines. ThML sets the notes' "J.A.B." closed; the print spaces it. CCEL shared "from our love" (your) and "how to be
+  abused" (abased). The Greek (tlg2062.tlg160) settles "humanity" and "amiss", misprints for humility and remiss.
 - Homilies on 2 Timothy 1-10 (collated 2026-12-30, n494-n537): no adjudicators needed. All 128 body hunks were settled by
   the five-OCR vote and a look at the OCRs, the 130 notes taken from ThML, and the built files read whole against the page
   by five readers (two homilies each, ~0.88 M tokens): 51 more fixes, those in the body all errors CCEL shares ("Despise
