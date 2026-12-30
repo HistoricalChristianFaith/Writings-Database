@@ -148,6 +148,11 @@ OCRs `aselectlibrary13unknuoft`, `selectlibraryofn13auguuoft` (double-spaced wor
   after closing punctuation and BEFORE a Greek word: compare each mark with its `thml_ctx` by script. Errors shared with
   CCEL came out of a trigram sweep against four OCRs of the print (a word or comma that all agree on, page breaks
   apart). The cached `selectlibraryofn13schaff` and `nicenefathers13unknuoft` are real extra OCRs of this volume.
+- Homilies on 1 Timothy (18 files + the Argument, p. 407, in no fathers2 file; collated 2026-12-30, 5 adjudicators, 5 fresh
+  page readers): leaves n426-n492 from ThML's `<pb>`. Every note lost; Homily 1 had lost eleven printed lines. From here on the
+  print sets "(Phil. i. 18), and" without a stop inside the bracket where CCEL writes "(Philip. i. 18.), and": a five-OCR vote
+  settles these hunks by script, but never "Cæsar"/"Caesar" (the OCRs drop ligatures). A dozen misprinted references: score each
+  reference's KJV verse against the words quoted before it.
 
 npnf114 (Chrysostom, Homilies on St. John and Hebrews, 1890) — scan `selectlibraryofn14auguuoft`, leaf = printed page
 + 20; its right page edge cuts line-final words, which fathers2 also lost ("know that [I] am"). A second, independent
